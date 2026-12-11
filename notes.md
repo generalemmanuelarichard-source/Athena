@@ -20,3 +20,8 @@ Together, these features make Qwen 3.5 Omni one of the first models that tru
 Google unveiled **Gemini 3.5 Live Translate**, an audio‑first model that can detect and translate **more than 70 languages in real time while preserving the speaker’s natural intonation and eliminating awkward pauses**. The system is being rolled out through the Gemini Live API, Google AI Studio and the Google Translate app, promising fluid, near‑instant multilingual conversations for calls, meetings and travel.  
 
 This marks a significant step toward truly natural speech‑to‑speech translation, moving beyond text‑based pipelines and making multilingual interaction seamless for everyday users.
+
+2026-12-11 19:40:10.897985
+**New thing I learned (December 2026)**  
+
+OpenAI’s latest flagship, **GPT‑6.3 Astra**, introduces a **“persistent mode”** for its Codex and Responses APIs. In this mode the model is allowed to keep working on a single request for hours—sometimes even a full day—so it can iteratively refine its answer, question its own assumptions, and improve over time. In benchmark tests where the model was given up to 24 hours per problem, persistent mode raised its success rate on hard math research tasks from 67 % to 78 % and dramatically improved performance on high‑performance‑kernel generation. This capability pushes LLMs beyond the usual “single‑turn” interaction, opening the door to long‑running, self‑directed problem‑solving and research assistance.
