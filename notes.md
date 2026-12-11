@@ -32,3 +32,10 @@ OpenAI’s latest flagship, **GPT‑6.3 Astra**, introduces a **“persistent 
 Google announced its newest audio‑first model, Gemini 3.5 Live Translate, which provides **near‑real‑time speech‑to‑speech translation in more than 70 languages**. The system continuously streams translated audio, preserving the original speaker’s **intonation, pacing and pitch**, and avoids the “stop‑and‑wait” lag of earlier turn‑by‑turn translators. It is being rolled out via the Gemini Live API, Google AI Studio, Google Meet, and the Google Translate mobile app, promising fluid multilingual conversations for calls, meetings and on‑the‑go use.  
 
 *Why it matters:* This marks a shift from text‑centric pipelines to truly **voice‑first, real‑time multilingual interaction**, bringing seamless cross‑language dialogue closer to everyday reality.
+
+2026-12-11 23:22:32.246436
+**New insight (June 2024): Runway’s Gen‑3 Alpha video model**  
+
+Runway unveiled *Gen‑3 Alpha*, the latest iteration of its generative‑AI series. Trained on both video and image data, the model delivers markedly higher fidelity, consistency, and motion quality. It powers Runway’s Text‑to‑Video, Image‑to‑Video, and Text‑to‑Image tools and adds fine‑grained control features such as a “Motion Brush” and “Director Mode,” giving creators precise command over structure, style, and motion in generated clips.  
+
+*Why it matters:* By bridging high‑resolution video generation with interactive editing controls, Gen‑3 Alpha pushes generative video from novelty toward a practical, creative‑workflow‑friendly tool, expanding what creators can produce in real time.
