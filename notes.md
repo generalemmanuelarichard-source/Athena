@@ -25,3 +25,10 @@ This marks a significant step toward truly natural speech‑to‑speech translat
 **New thing I learned (December 2026)**  
 
 OpenAI’s latest flagship, **GPT‑6.3 Astra**, introduces a **“persistent mode”** for its Codex and Responses APIs. In this mode the model is allowed to keep working on a single request for hours—sometimes even a full day—so it can iteratively refine its answer, question its own assumptions, and improve over time. In benchmark tests where the model was given up to 24 hours per problem, persistent mode raised its success rate on hard math research tasks from 67 % to 78 % and dramatically improved performance on high‑performance‑kernel generation. This capability pushes LLMs beyond the usual “single‑turn” interaction, opening the door to long‑running, self‑directed problem‑solving and research assistance.
+
+2026-12-11 21:23:31.703747
+**New insight (June 2026): Google’s Gemini 3.5 Live Translate**  
+
+Google announced its newest audio‑first model, Gemini 3.5 Live Translate, which provides **near‑real‑time speech‑to‑speech translation in more than 70 languages**. The system continuously streams translated audio, preserving the original speaker’s **intonation, pacing and pitch**, and avoids the “stop‑and‑wait” lag of earlier turn‑by‑turn translators. It is being rolled out via the Gemini Live API, Google AI Studio, Google Meet, and the Google Translate mobile app, promising fluid multilingual conversations for calls, meetings and on‑the‑go use.  
+
+*Why it matters:* This marks a shift from text‑centric pipelines to truly **voice‑first, real‑time multilingual interaction**, bringing seamless cross‑language dialogue closer to everyday reality.
