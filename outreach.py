@@ -23,7 +23,9 @@ def get(u):
 
 def grab(u):
     base = "/".join((u if u.startswith("http") else "https://" + u).split("/")[:3])
-    page = requests.get(base, headers=UA, timeout=15).text
+    pg = requests.get(base, headers=UA, timeout=15)
+    assert pg.status_code == 200 and "just a moment" not in pg.text.lower()[:2000], "blocked by the store, HTTP " + str(pg.status_code)
+    page = pg.text
     low = page.lower()
     text = re.sub(r"\s+", " ", re.sub(r"<[^>]+>", " ", re.sub(r"<(script|style)[\s\S]*?</\1>", " ", page)))[:3000]
     raw = [e for e in set(re.findall(r"[\w.+-]+@[\w-]+\.[\w.-]*[a-z]", page)) if not e.lower().endswith((".png", ".jpg", ".jpeg", ".webp", ".gif", ".svg"))]
@@ -132,7 +134,7 @@ def research(raw):
             lo, hi = tier(float(field(j, "median_price_usd") or 0))
             rows.append({"status": "READY" if not bad else "REVIEW: " + ", ".join(bad), "store": base, "country": field(j, "country"), "best_time": when(tz), "product_used": used, "verified_problem": prob, "starting_price": "$" + str(lo) + " to $" + str(hi), "valid_emails": ", ".join(mails) or "NONE FOUND", "subject": field(j, "subject"), "email": e})
         except Exception as ex:
-            rows.append({"status": "REVIEW: could not open this store", "store": u})
+            rows.append({"status": "REVIEW: " + str(ex), "store": u})
         bar.progress((i + 1) / len(urls))
         time.sleep(12)
     bar.empty()
