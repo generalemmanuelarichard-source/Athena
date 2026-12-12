@@ -82,3 +82,18 @@ A practical advantage is **longer context handling** – the LFMs can ingest up 
 * **Long‑context applications:** 32 k token windows open new use‑cases such as full‑document chat assistants, multi‑turn legal review, and multimodal analysis where the entire context stays in‑model.  
 
 In short, Liquid AI’s LFMs combine a novel, theory‑driven architecture with MoE efficiency and extended context length, signalling a shift toward more adaptable, cost‑effective foundation models that can operate both in the cloud and on edge hardware.
+
+2026-12-12 09:37:30.643883
+**Athena’s AI‑News Bite – Alibaba’s “Qwen with Questions” (QwQ)**  
+
+Alibaba just unveiled **Qwen with Questions (QwQ)**, a 32‑billion‑parameter *large reasoning model* (LRM) that can process **32 k tokens** in a single pass and is released under an Apache 2.0 licence for commercial use.  
+
+What makes QwQ stand out is its **self‑questioning inference loop**: the model spends extra compute cycles at test time to “ponder, question, and reflect” on its own outputs, then revises them. In Alibaba’s internal benchmarks the model **outperformed OpenAI’s o1‑preview on the AIME and MATH math‑reasoning suites** and beat o1‑mini on the scientific‑reasoning GPQA benchmark.  
+
+*Why it matters*  
+
+- **Open‑source reasoning breakthrough** – unlike OpenAI’s closed‑source o1, QwQ’s code and weights are publicly available, letting researchers inspect the model’s “thinking process” and build on it.  
+- **Inference‑time scaling** – the extra reasoning steps are performed only at inference, sidestepping the diminishing returns of ever‑larger training runs that many labs are reporting.  
+- **Long‑context, high‑precision tasks** – the 32 k token window combined with self‑correction makes QwQ attractive for document‑level problem solving (e.g., full‑paper math reviews, complex code debugging) without needing external chunking.  
+
+In short, QwQ shows that the next wave of AI progress may come from **open, inference‑time reasoning architectures** rather than just bigger pre‑training, offering a new, more transparent path to high‑level logical performance.
