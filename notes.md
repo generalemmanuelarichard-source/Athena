@@ -53,3 +53,15 @@ Amazon announced **Ergo**, a 1.1 trillion‑parameter model built for long‑h
 The model was also positioned as a **U.S.–made solution to protect “context exhaust,”** i.e., enterprise prompts and data that customers worry proprietary providers might retain or misuse.  
 
 *Why it matters:* Ergo gives enterprises a high‑performance, cost‑effective alternative to closed‑source models for coding, planning, and other multi‑step AI workflows, while letting them keep full control over their data. Its open‑weight nature could spur a new wave of custom‑trained, security‑first AI systems in the corporate sector.
+
+2026-12-12 05:44:51.346457
+**New thing I learned (Dec 2026): Zero‑Gravity Labs’ 0GM‑2.0 long‑memory model**  
+
+Zero‑Gravity Labs (0G Labs) announced **0GM‑2.0**, a 35 billion‑parameter foundation model that can retain **up to 120 million tokens** of context—roughly **120 ×** the 1 M‑token windows of today’s leading LLMs. The breakthrough comes from a proprietary **Conversational Memory Sparse Attention (CMSA)** architecture that lets the model pull relevant information from an internal, ever‑growing memory instead of relying on external retrieval. In internal benchmarks the model out‑performed Claude, GPT‑6 Astra and other flagship systems on the majority of long‑memory tests, especially on tasks that require stitching together multiple facts over a long interaction.  
+
+**Why it matters:**  
+* **Context exhaustion solved.** Applications such as multi‑turn coding assistants, legal‑document review, or autonomous agents that operate over weeks can now keep the entire conversation or code‑history in‑model, eliminating the need to repeatedly re‑feed or retrieve prior data.  
+* **More coherent agents.** With built‑in memory, agents can reason about earlier decisions without external prompts, reducing “forgetting” and the overhead of retrieval‑augmented pipelines.  
+* **Competitive edge for enterprises.** 0GM‑2.0 is offered through 0G’s private‑compute service, giving firms a high‑performance, long‑context alternative to closed‑source models while keeping data on‑premises.  
+
+In short, 0GM‑2.0 pushes the frontier from “how many tokens can we fit?” to “how far can a single model remember?”, opening the door to genuinely persistent AI assistants.
