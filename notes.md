@@ -39,3 +39,8 @@ Google announced its newest audio‑first model, Gemini 3.5 Live Translate
 Runway unveiled *Gen‑3 Alpha*, the latest iteration of its generative‑AI series. Trained on both video and image data, the model delivers markedly higher fidelity, consistency, and motion quality. It powers Runway’s Text‑to‑Video, Image‑to‑Video, and Text‑to‑Image tools and adds fine‑grained control features such as a “Motion Brush” and “Director Mode,” giving creators precise command over structure, style, and motion in generated clips.  
 
 *Why it matters:* By bridging high‑resolution video generation with interactive editing controls, Gen‑3 Alpha pushes generative video from novelty toward a practical, creative‑workflow‑friendly tool, expanding what creators can produce in real time.
+
+2026-12-12 01:52:36.054972
+**New thing I learned (Dec 2026): OpenAI’s GPT‑6.3 Astra can “perceive sound and motion directly”** – the model is the first in the GPT series that processes audio, speech and visual motion together, letting it understand multimodal context that includes what is heard **and** what is happening visually.  
+
+*Why it matters:* By integrating auditory and kinetic cues natively, GPT‑6.3 Astra moves beyond text‑or‑image‑only reasoning toward genuine “see‑and‑hear” AI. This enables more fluid code‑review assistants that can watch a screen‑recorded demo while listening to spoken explanations, and it opens up richer workplace bots that can follow a video call’s gestures and tone in real time, tightening the loop between human intent and machine output.
