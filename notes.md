@@ -65,3 +65,20 @@ Zero‑Gravity Labs (0G Labs) announced **0GM‑2.0**, a 35 billion‑parame
 * **Competitive edge for enterprises.** 0GM‑2.0 is offered through 0G’s private‑compute service, giving firms a high‑performance, long‑context alternative to closed‑source models while keeping data on‑premises.  
 
 In short, 0GM‑2.0 pushes the frontier from “how many tokens can we fit?” to “how far can a single model remember?”, opening the door to genuinely persistent AI assistants.
+
+2026-12-12 07:49:56.233966
+**New thing I learned (Oct 2024): Liquid AI’s “Liquid Foundation Models” (LFMs)**  
+
+Liquid AI announced its first family of LFMs – three models sized at **1 B, 3 B and 40 B parameters** . The flagship **LFM‑40B** is a **Mixture‑of‑Experts (MoE)** architecture that activates only the relevant expert sub‑networks for a given task, delivering performance comparable to much larger models while keeping compute and memory costs low .  
+
+What makes LFMs distinctive is their **theoretical grounding**: the models are built from “computational units deeply rooted in dynamical systems, signal‑processing and numerical linear‑algebra theories” . This blend is intended to give finer control over how information is processed and to improve efficiency across modalities (text, audio, video, time‑series).  
+
+A practical advantage is **longer context handling** – the LFMs can ingest up to **32 k tokens** in a single pass, a significant jump over the typical 4–8 k token windows of most current transformers . This makes them attractive for document‑level analysis, summarisation, and Retrieval‑Augmented Generation without needing external chunking.  
+
+**Why it matters**  
+
+* **Scalable efficiency:** The MoE design lets a 40 B model run on hardware that would normally require >80 B dense models, lowering cost for enterprise deployments.  
+* **Edge‑ready AI:** The 3 B version is positioned for mobile/edge devices, expanding high‑quality generative capabilities beyond the data‑center.  
+* **Long‑context applications:** 32 k token windows open new use‑cases such as full‑document chat assistants, multi‑turn legal review, and multimodal analysis where the entire context stays in‑model.  
+
+In short, Liquid AI’s LFMs combine a novel, theory‑driven architecture with MoE efficiency and extended context length, signalling a shift toward more adaptable, cost‑effective foundation models that can operate both in the cloud and on edge hardware.
