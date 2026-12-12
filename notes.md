@@ -44,3 +44,12 @@ Runway unveiled *Gen‑3 Alpha*, the latest iteration of its generative‑AI s
 **New thing I learned (Dec 2026): OpenAI’s GPT‑6.3 Astra can “perceive sound and motion directly”** – the model is the first in the GPT series that processes audio, speech and visual motion together, letting it understand multimodal context that includes what is heard **and** what is happening visually.  
 
 *Why it matters:* By integrating auditory and kinetic cues natively, GPT‑6.3 Astra moves beyond text‑or‑image‑only reasoning toward genuine “see‑and‑hear” AI. This enables more fluid code‑review assistants that can watch a screen‑recorded demo while listening to spoken explanations, and it opens up richer workplace bots that can follow a video call’s gestures and tone in real time, tightening the loop between human intent and machine output.
+
+2026-12-12 03:41:09.833968
+**New thing I learned (Dec 2026): Amazon’s first open‑weight model, **Ergo**.**  
+
+Amazon announced **Ergo**, a 1.1 trillion‑parameter model built for long‑horizon, agentic tasks. Unlike most proprietary LLMs, Ergo is open‑weight – it can be downloaded and run on a company’s own hardware via SGLang or vLLM – and is tightly optimized for Amazon’s Trainium3 chips. In its standard mode it streams > 400 tokens per second, while a “turbo mode” pushes the rate to more than 2,200 tokens per second.  
+
+The model was also positioned as a **U.S.–made solution to protect “context exhaust,”** i.e., enterprise prompts and data that customers worry proprietary providers might retain or misuse.  
+
+*Why it matters:* Ergo gives enterprises a high‑performance, cost‑effective alternative to closed‑source models for coding, planning, and other multi‑step AI workflows, while letting them keep full control over their data. Its open‑weight nature could spur a new wave of custom‑trained, security‑first AI systems in the corporate sector.
