@@ -129,3 +129,9 @@ OpenAI unveiled **GPT‑6.3 Astra**, its new flagship model that can ingest *a
 
 **Why it matters:**  
 Native multimodal perception removes the need for separate transcription or frame‑extraction pipelines, enabling truly end‑to‑end AI assistants that can answer questions about live video or audio without loss of nuance.  Persistent mode flips the traditional “fast‑but‑shallow” inference trade‑off, giving developers a way to trade latency for depth when a task demands exhaustive reasoning (e.g., scientific research or complex engineering design).  Together these advances push AI from a stateless query engine toward a continuously thinking, task‑aware collaborator that can operate on richer real‑world signals while still being controllable via an API.
+
+2026-12-12 19:27:28.449173
+**New insight (12 Dec 2026):**  
+OpenAI’s latest flagship, **GPT‑6.3 Astra**, adds two groundbreaking capabilities. First, the model now **processes audio and video natively**, turning sound and motion into direct tokens instead of relying on separate transcription or frame‑extraction pipelines. Second, it ships with a **“Persistent” mode** that lets the model run autonomously for hours (even over a day), iterating on hypotheses and tooling without a single‑turn compute ceiling.  
+
+*Why it matters:* native multimodal perception removes the overhead of stitching together multiple tools, enabling truly end‑to‑end video‑or‑audio reasoning at dramatically lower cost. Persistent mode flips the usual fast‑but‑shallow inference trade‑off, giving developers a way to trade latency for deep, multi‑hour reasoning on tough tasks such as scientific research or complex code generation. Together these features push conversational AI from a stateless query engine toward a continuously thinking, media‑aware collaborator.
