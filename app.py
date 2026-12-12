@@ -24,6 +24,10 @@ holder = st.empty()
 holder.markdown(face("idle", 0, ss.get("mood", "calm")), unsafe_allow_html=True)
 m = st.chat_input("Talk to me, Boss")
 if not m: st.stop()
+    if m.lower().startswith("research"):
+    from outreach import research
+    rows = research(m[8:])
+    m = "I just studied these stores for outreach: " + "; ".join(r["store"] + " in " + r.get("country", "unknown country") + " at " + r.get("price", "no price") for r in rows) + ". React in two sentences."
 holder.markdown(face("think", 0, ss.get("mood", "calm")), unsafe_allow_html=True)
 
 chat = ss.setdefault("chat", [])
