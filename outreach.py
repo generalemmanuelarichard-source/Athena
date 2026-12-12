@@ -11,10 +11,8 @@ def mx_ok(d):
         import dns.resolver
         dns.resolver.resolve(d, "MX", lifetime=5)
         return True
-    except ImportError:
-        return True
-    except Exception:
-        return False
+    except Exception as e:
+        return type(e).__name__ not in ("NXDOMAIN", "NoAnswer")
 
 def get(u):
     try:
@@ -37,10 +35,13 @@ def grab(u):
     except Exception:
         pass
     found = []
-    r1, r2 = get(base + "/policies/refund-policy"), get(base + "/pages/refund-policy")
-    if not (r1 and r1.status_code == 200) and not (r2 and r2.status_code == 200):
-        found.append(("no refund policy page", "both /policies/refund-policy and /pages/refund-policy are missing"))
-    if 'type="email"' not in low and "newsletter" not in low and "klaviyo" not in low:
+    codes = []
+    for p in ["/policies/refund-policy", "/pages/refund-policy", "/pages/returns", "/pages/return-policy", "/pages/refund"]:
+        x = get(base + p)
+        codes.append(x.status_code if x else 0)
+    if all(c == 404 for c in codes) and "refund" not in low and "return" not in low:
+        found.append(("no refund or returns page", "five common policy addresses all returned not found, and the homepage never mentions refunds or returns"))
+    if 'type="email"' not in low and "newsletter" not in low and "klaviyo" not in low and "subscribe" not in low:
         found.append(("no email signup on the homepage", "no email form or newsletter text found on the homepage"))
     if handle:
         pr = get(base + "/products/" + handle)
@@ -84,11 +85,11 @@ def research(raw):
             med = prices[len(prices) // 2] if prices else 0
             if found:
                 prob, ev = found[0]
-                guide = "VERIFIED PROBLEM (checked by code, safe to mention): " + prob + ". Evidence: " + ev + ". Mention only this problem."
+                guide = "VERIFIED PROBLEM (checked by code): " + prob + ". Evidence: " + ev + ". Mention only this problem."
             else:
                 prob, ev = "none verified", ""
                 guide = "NO verified problem. Do not claim any problem. Write a friendly, curious email that asks one question about how they get customers or handle reviews and returns."
-            p = "You are helping Emmanuel, a Shopify specialist in Lagos, write outreach to a store. STORE: " + base + ". Median product price in the store's currency (0 unknown): " + str(med) + ". Products seen: " + str(len(prices)) + ". Homepage text: " + text + ". " + guide + " Reply with ONLY a JSON object with these keys: country (best guess from currency, shipping, address, language, domain), tz (IANA timezone like America/New_York), rev_month_usd (honest monthly revenue estimate in USD as a plain number, low if the store looks new or thin), gain_pct (realistic percent sales lift from fixing the problem, plain number from 3 to 15), subject (under 8 words, includes the store name), email (under 90 words, casual, first person from Emmanuel, starts with Hi and the store name, uses careful words like could or may and never usually or guaranteed, does NOT mention any price, offers a free 3-point mini review of their store, asks one yes or no question such as: Want me to send it over?, and ends with: If this isn't relevant, just reply no and I won't email again. Never invent facts, results or clients)."
+            p = "You are helping write outreach to an online store. STORE: " + base + ". Work out the STORE's own country from its currency, shipping, address, language and domain. The sender's location must never be used for this. Median product price in the store's currency (0 unknown): " + str(med) + ". Products seen: " + str(len(prices)) + ". Homepage text: " + text + ". " + guide + " Reply with ONLY a JSON object with these keys: country (the store's country), tz (IANA timezone of the store's country, like America/New_York), rev_month_usd (honest monthly revenue estimate in USD as a plain number, low if the store looks new or thin), gain_pct (realistic percent sales lift from fixing the problem, plain number from 3 to 15), subject (under 8 words, includes the store name), email (under 90 words, casual, written by Emmanuel in first person, starts with Hi and the store name, says he is a Shopify specialist based in Lagos, uses careful words like could or may and never usually or guaranteed, does NOT mention any price, offers a free 3-point mini review of their store, asks one yes or no question such as: Want me to send it over?, and ends with: If this isn't relevant, just reply no and I won't email again. Never invent facts, results or clients)."
             j = ask(p)
             rev = float(field(j, "rev_month_usd") or 0)
             gain = rev * float(field(j, "gain_pct") or 5) / 100
